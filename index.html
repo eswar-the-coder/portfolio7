@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Rivera | Portfolio</title>
+    <meta
+      name="description"
+      content="A modern single-page portfolio built with HTML, CSS, and vanilla JavaScript."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home">Alex Rivera</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Frontend Developer</p>
+          <h1>I build clean, modern web experiences.</h1>
+          <p class="hero-text">
+            I turn ideas into responsive websites with thoughtful design and smooth user interactions.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="#contact">Hire Me</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2>Passionate about creating useful digital products.</h2>
+        </div>
+        <p>
+          I am a web developer focused on building fast, accessible, and attractive websites. I enjoy
+          combining layout, interaction, and performance to deliver polished experiences.
+        </p>
+      </section>
+
+      <section id="skills" class="section alt-bg">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>What I work with</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">HTML5</div>
+          <div class="skill-card">CSS3</div>
+          <div class="skill-card">JavaScript</div>
+          <div class="skill-card">Responsive Design</div>
+          <div class="skill-card">UI/UX Basics</div>
+          <div class="skill-card">Performance</div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Studio Landing Page</h3>
+            <p>A polished landing page for a creative studio with a clean visual hierarchy.</p>
+          </article>
+          <article class="project-card">
+            <h3>Product Dashboard</h3>
+            <p>An interactive dashboard layout built for a modern SaaS product experience.</p>
+          </article>
+          <article class="project-card">
+            <h3>Personal Blog</h3>
+            <p>A simple and elegant blog design focused on readability and speed.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt-bg">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something great.</h2>
+        </div>
+        <p>Email me at <a href="mailto:alex@example.com">alex@example.com</a></p>
+        <a class="btn btn-primary" href="mailto:alex@example.com">Send Message</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Alex Rivera. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
